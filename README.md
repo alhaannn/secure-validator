@@ -45,12 +45,12 @@ git clone [https://github.com/your-username/smart-password-validator.git](https:
 cd smart-password-validator
 
 
-**Run the Validator**
-*Test the script interactively:*
+##Run the Validator
+Test the script interactively:
  python SmartPasswordValidatorVersion1-6.py
 
 
-*API Implementation*
+##API Implementation
 from smart_password_validator import is_valid_password
 
 # Simple boolean check
@@ -58,7 +58,7 @@ if is_valid_password("RiverWalk#42"):
     print("Password is Secure & Memorable")
 
 
-🏆 Hackathon Recognition
+##🏆 Hackathon Recognition
 Event: Empathy Encryption Python Hackathon.
 
 Status: Certified Participation.
@@ -66,7 +66,7 @@ Status: Certified Participation.
 Core Philosophy: Solving for the "middle ground"—avoiding both trivial predictability and unmemorable random strings.
 
 
-👤 Author
+##👤 Author
 Alhan Bellary
 
 BCA Student (NEP)
@@ -74,3 +74,4 @@ BCA Student (NEP)
 Oracle Certified Data Science Professional
 
 IBM Certified AI Literacy
+
